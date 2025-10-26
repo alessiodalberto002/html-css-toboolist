@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(234, 234, 234);
+}
+
+.header-bg {
+    background-color: white;
+    height: 100px;
+}
+
+#main-logo{
+    height: 80px;
+    background-color: white;
+    border-radius: 15%;
+    vertical-align: middle;
+}
+
+#logo-heading {
+    font-size: 50px;
+}
+
+.logo{
+    margin-left: 50px;
+}
