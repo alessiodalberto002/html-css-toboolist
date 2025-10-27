@@ -5,25 +5,59 @@
 }
 
 body {
+    font-family: "Inter", sans-serif;
     background-color: rgb(234, 234, 234);
 }
 
 .header-bg {
     background-color: white;
     height: 100px;
+    margin-bottom: 30px;
 }
 
 #main-logo{
     height: 80px;
-    background-color: white;
-    border-radius: 15%;
     vertical-align: middle;
+    margin-top: 10px;
 }
 
 #logo-heading {
     font-size: 50px;
+    font-weight: bold;
+    vertical-align: middle;
 }
 
 .logo{
     margin-left: 50px;
+}
+
+
+.main-center {
+    background-color: white;
+    height: 780px;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.button-left {
+    background-color: rgb(0, 17, 255);
+    border: 1px solid rgb(0, 17, 255);
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.button-right {
+    border: 1px solid rgb(0, 17, 255);
+    color: black;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.padding-button {
+    padding: 20px;
+}
+
+.margin-button {
+    margin-right: 10px;
 }
