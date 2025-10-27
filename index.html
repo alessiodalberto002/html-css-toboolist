@@ -1,38 +1,94 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">   
-
     <link rel="stylesheet" href="css/style.css">
 
-    <title>Document</title>
+    <title>Toboolist</title>
+
 </head>
 <body>
 
-    <header class="header-bg">
-        <section class="logo">
-            <img id="main-logo" src="assets/img/logo_copia.png" alt="Logo Toboolist">
-            <span id="logo-heading">Toboolist</span>
+    <header>
+        <section class="container">
+            <img class="img-logo" src="assets/img/logo_copia.png" alt="Toboolist Logo">
+            <span class="logo"> Toboolist</span>
         </section>
     </header>
 
-    <main class="main-center">
-
-        <section class="padding-button">
-            <span class="margin-button button-left">Add Task</span>
-            <span class="button-right">Add Section</span>
+    <main>
+        <section class="actions">
+            <button class="button primary">Add Task</button>
+            <button class="button">Add Section</button>
         </section>
+
         <hr>
 
-        <section>
-            
+        <section class="task-section">
+            <h2 class="section-title">▼ New Task</h2>
+            <ul class="task-list">
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Quarterly Newsletter</span>
+                    <span class="task-tag tag-editorial">Editorial</span>
+                </li>
+            </ul>
         </section>
+
+        <section class="task-section">
+            <h2 class="section-title">▼ Today</h2>
+            <ul class="task-list">
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Recruiting blog post</span>
+                    <span class="task-tag tag-editorial">Editorial</span>
+                </li>
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Mobile app launch</span>
+                    <span class="task-tag tag-q1-goals">Q1 Goals</span>
+                </li>
+                <li class="task-item">
+                    <span class="task-status status-pending">✖</span>
+                    <span>Interview John H.</span>
+                    <span class="task-tag tag-recruiting">Recruiting</span>
+                </li>
+                <li class="task-item">
+                    <span class="task-status status-pending">✖</span>
+                    <span>Summit update to mobile storefronts</span>
+                    <span class="task-tag tag-mobile">Mobile</span>
+                </li>
+            </ul>
+        </section>
+
+        <section class="task-section">
+            <h2 class="section-title">▼ Upcoming</h2>
+            <ul class="task-list">
+                <li class="task-item">
+                    <span class="task-status status-pending">✖</span>
+                    <span>Schedule meeting with Alex</span>
+                    </li>
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Homepage refresh</span>
+                    <span class="task-tag tag-website">Website</span>
+                </li>
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Onboard new Sales team members</span>
+                    <span class="task-tag tag-sales">Sales</span>
+                </li>
+                <li class="task-item">
+                    <span class="task-status status-completed">✔</span>
+                    <span>Review editorial calendar</span>
+                    <span class="task-tag tag-editorial">Editorial</span>
+                </li>
+            </ul>
+        </section>
+
     </main>
-    
+
 </body>
 </html>

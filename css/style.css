@@ -1,63 +1,146 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+  /* Stili Generali e Reset */
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
 
-body {
-    font-family: "Inter", sans-serif;
-    background-color: rgb(234, 234, 234);
-}
+  body {
+      font-family:"Helvetica Neue", Arial, sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+  }
 
-.header-bg {
-    background-color: white;
-    height: 100px;
-    margin-bottom: 30px;
-}
+  /* Contenitori di Layout */
+  .container {
+      width: 80%;
+      max-width: 1200px;
+      margin: 0 auto;
+  }
 
-#main-logo{
-    height: 80px;
-    vertical-align: middle;
-    margin-top: 10px;
-}
+  /* HEADER */
+  header {
+      background-color: white;
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+  }
 
-#logo-heading {
-    font-size: 50px;
-    font-weight: bold;
-    vertical-align: middle;
-}
+  .img-logo {
+      vertical-align: middle;
+  }
 
-.logo{
-    margin-left: 50px;
-}
+  .logo {
+      font-size: 35px;
+      font-weight: bold;
+      color: #333;
+      vertical-align: middle;
+  }
 
+  /* MAIN */
+  main {
+      width: 50%;
+      /* Larghezza del contenitore della lista */
+      margin: 40px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+  }
 
-.main-center {
-    background-color: white;
-    height: 780px;
-    width: 1000px;
-    margin: 0 auto;
-}
+  /* Pulsanti e Azioni */
+  .actions {
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+  }
 
-.button-left {
-    background-color: rgb(0, 17, 255);
-    border: 1px solid rgb(0, 17, 255);
-    color: white;
-    border-radius: 5px;
-    padding: 10px;
-}
+  .button {
+      padding: 8px 15px;
+      border: 1px solid #ccc;
+      background-color: #fff;
+      color: #333;
+      border-radius: 4px;
+      margin-right: 10px;
+      display: inline-block;
+      /* Per allinearli */
+  }
 
-.button-right {
-    border: 1px solid rgb(0, 17, 255);
-    color: black;
-    border-radius: 5px;
-    padding: 10px;
-}
+  .button.primary {
+      background-color: #1a73e8;
+      color: white;
+      border-color: #1a73e8;
+  }
 
-.padding-button {
-    padding: 20px;
-}
+  /* Sezioni della lista */
+  .task-section {
+      margin: 25px 0;
+  }
 
-.margin-button {
-    margin-right: 10px;
-}
+  .section-title {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #333;
+      /* Usa display: block per assicurare che occupi la sua riga */
+  }
+
+  .task-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+  }
+
+  .task-item {
+      padding: 8px 0;
+  }
+
+  .task-status {
+      margin-right: 10px;
+      font-size: 12px;
+      padding: 2px 5px;
+  }
+
+  .task-tag {
+      padding: 2px 8px;
+      font-size: 12px;
+      border-radius: 12px;
+      color: white;
+      font-weight: 500;
+      margin-left: 10px;
+  }
+
+  /* Colori dei Tag */
+  .tag-editorial {
+      background-color: #1a73e8;
+  }
+
+  .tag-q1-goals {
+      background-color: #9c27b0;
+  }
+
+  .tag-recruiting {
+      background-color: #4caf50;
+  }
+
+  .tag-mobile {
+      background-color: #ff9800;
+  }
+
+  .tag-website {
+      background-color: #e91e63;
+  }
+
+  .tag-sales {
+      background-color: #8bc34a;
+  }
+
+  .status-completed {
+      color: green;
+      border: 1px solid green;
+      border-radius: 50%;
+  }
+
+  .status-pending {
+      color: red;
+      border: 1px solid red;
+      border-radius: 50%;
+  }
